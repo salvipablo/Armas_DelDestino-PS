@@ -72,10 +72,12 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
 /Assets/Fantasy Skybox FREE/*
-/Assets/Fantasy Wooden GUI  Free/*
 /Assets/FantasyEnvironments/*
 /Assets/GUI_Parts/*
 /Assets/TerrainSampleAssets/*
 /Assets/Leohpaz/*
 /Assets/JMO Assets/*
 /.idea/
+/Assets/Holotna/*
+/Assets/Idyllic Fantasy Nature/*
+/Assets/RPG_inventory_icons/*
