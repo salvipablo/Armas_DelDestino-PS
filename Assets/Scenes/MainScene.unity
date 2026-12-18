@@ -14719,8 +14719,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 733115502}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.29117364, z: -0, w: 0.9566703}
-  m_LocalPosition: {x: 500, y: 19.16, z: 1.19}
+  m_LocalRotation: {x: -0, y: -0.59601504, z: -0, w: 0.80297333}
+  m_LocalPosition: {x: 493.20407, y: 17.36, z: 40.120796}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -14728,7 +14728,7 @@ Transform:
   - {fileID: 1964904571}
   - {fileID: 266996941}
   m_Father: {fileID: 376777081}
-  m_LocalEulerAnglesHint: {x: 0, y: 33.856, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -73.17, z: 0}
 --- !u!136 &733115504
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -14814,7 +14814,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 831ac776f65259a478d8e5dcaeebc493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  movSpeed: 5
+  movSpeed: 9
   turnSensitivity: {x: 2, y: 2}
   jumpForce: 200
   itCanJump: 0
